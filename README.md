@@ -51,7 +51,7 @@ Manual Compatibility Testing
 - Add clear empty-cart messaging for better user experience.
 
 ## Final Output File
-- Task-02_Compatibility_Testing_Final_Output.docx
+- Compatibility_Testing.docx
 
 ## Conclusion
 The e-commerce website is mostly compatible across modern browsers and
